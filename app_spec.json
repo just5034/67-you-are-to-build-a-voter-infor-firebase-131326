@@ -1,0 +1,1 @@
+{"name": "67-you-are-to-build-a-voter-infor-firebase-131326", "spec": {"port": 8000, "containers": [{"image": "", "name": "67-you-are-to-build-a-voter-infor-firebase-131326", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
